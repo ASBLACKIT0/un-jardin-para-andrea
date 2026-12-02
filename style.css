@@ -1,0 +1,375 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff6f8;
+  color: #704454;
+  overflow-x: hidden;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* PORTADA */
+
+.welcome {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px;
+  background:
+    radial-gradient(circle at top left, #ffe0eb, transparent 45%),
+    radial-gradient(circle at bottom right, #f9dce7, transparent 45%),
+    #fff6f8;
+}
+
+.welcome-content {
+  max-width: 550px;
+  animation: appear 1.5s ease;
+}
+
+.small-flower {
+  font-size: 65px;
+  display: block;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.eyebrow {
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: 11px;
+  color: #bd7891;
+  margin-bottom: 15px;
+}
+
+h1, h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+}
+
+.welcome h1 {
+  font-size: clamp(45px, 10vw, 75px);
+  color: #a54e70;
+}
+
+.welcome-text {
+  margin: 20px 0 30px;
+  line-height: 1.9;
+  color: #936477;
+}
+
+.main-button {
+  background: linear-gradient(135deg, #d77e9e, #b85e80);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 40px;
+  font-family: inherit;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 8px 25px #c979993d;
+  transition: .3s;
+}
+
+.main-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px #c9799955;
+}
+
+.signature {
+  margin-top: 35px;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+}
+
+/* JARDÍN */
+
+.garden {
+  min-height: 100vh;
+  padding: 70px 20px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 0%, #ffe3ed, transparent 65%),
+    #fff8fa;
+  animation: appear 1.2s ease;
+}
+
+.garden-header {
+  max-width: 650px;
+  margin: 0 auto 50px;
+}
+
+.garden-header h2 {
+  font-size: clamp(30px, 6vw, 43px);
+  color: #a54e70;
+  margin-bottom: 15px;
+}
+
+.garden-header p:last-child {
+  font-size: 13px;
+  line-height: 2;
+  color: #976c7e;
+}
+
+/* FLORES */
+
+.flowers {
+  max-width: 850px;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+.flower {
+  width: 135px;
+  height: 155px;
+  background: #ffffffc9;
+  border: 1px solid #f5d9e3;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: .4s;
+  box-shadow: 0 8px 20px #d99aaf19;
+}
+
+.flower:hover {
+  transform: translateY(-10px) rotate(-3deg);
+  background: white;
+}
+
+.flower span {
+  display: block;
+  font-size: 48px;
+  margin-bottom: 12px;
+  transition: .3s;
+}
+
+.flower:hover span {
+  transform: scale(1.2);
+}
+
+.flower small {
+  font-size: 10px;
+  color: #a56c81;
+}
+
+/* MENSAJES */
+
+.message-box {
+  max-width: 550px;
+  min-height: 90px;
+  margin: 35px auto 65px;
+  padding: 25px;
+  border-radius: 20px;
+  background: #fff;
+  border: 1px solid #f4dce5;
+  box-shadow: 0 8px 25px #c98ba51c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.8;
+  font-size: 13px;
+}
+
+/* CARTA */
+
+.letter-section {
+  max-width: 650px;
+  margin: auto;
+}
+
+.divider {
+  color: #d58da7;
+  margin-bottom: 35px;
+}
+
+.letter-section h2 {
+  font-size: 29px;
+  color: #a54e70;
+}
+
+.letter-section > p {
+  margin: 15px 0 25px;
+  font-size: 13px;
+}
+
+.envelope {
+  border: none;
+  background: #f9e0e9;
+  color: #a54e70;
+  border-radius: 20px;
+  padding: 20px 30px;
+  cursor: pointer;
+  font-size: 35px;
+  transition: .3s;
+}
+
+.envelope:hover {
+  transform: scale(1.06);
+}
+
+.envelope span {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.letter {
+  margin: 30px auto;
+  padding: 35px 30px;
+  background: #fffdfb;
+  border: 1px solid #f2d7e0;
+  border-radius: 8px;
+  box-shadow: 0 12px 35px #b87b901c;
+  text-align: left;
+  line-height: 2;
+  font-size: 13px;
+  animation: appear 1s ease;
+}
+
+.letter-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 25px;
+  color: #b75c7d;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.letter p {
+  margin-bottom: 18px;
+}
+
+.letter-signature {
+  text-align: right;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  color: #b75c7d;
+}
+
+/* SORPRESA FINAL */
+
+.final-section {
+  margin: 70px auto 35px;
+}
+
+.final-message {
+  max-width: 570px;
+  margin: 35px auto;
+  padding: 40px 25px;
+  border-radius: 25px;
+  background: linear-gradient(145deg, #fff, #ffeaf1);
+  box-shadow: 0 10px 35px #d99aaf25;
+  animation: appear 1.2s ease;
+}
+
+.bouquet {
+  font-size: 55px;
+  margin-bottom: 25px;
+  animation: float 3s infinite;
+}
+
+.final-message h2 {
+  color: #a54e70;
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.final-message p {
+  font-size: 13px;
+  line-height: 2;
+  margin-bottom: 15px;
+}
+
+.final-highlight {
+  color: #bd6686;
+  font-family: 'Playfair Display', serif;
+  font-size: 21px !important;
+  font-style: italic;
+}
+
+.final-message span {
+  font-size: 12px;
+  color: #a56c81;
+}
+
+footer {
+  margin-top: 60px;
+  font-size: 11px;
+  color: #b58b9b;
+}
+
+/* PÉTALOS */
+
+.petal {
+  position: fixed;
+  top: -30px;
+  z-index: 10;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(500deg);
+    opacity: 0;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media(max-width: 600px) {
+  .garden {
+    padding: 55px 15px;
+  }
+
+  .flowers {
+    gap: 12px;
+  }
+
+  .flower {
+    width: 105px;
+    height: 130px;
+  }
+
+  .flower span {
+    font-size: 40px;
+  }
+
+  .letter {
+    padding: 25px 20px;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
